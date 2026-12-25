@@ -1,0 +1,204 @@
+{
+    "actions": [
+        {
+            "COMMAND": null,
+            "RESPONSE": null
+        },
+        {
+            "COMMAND": "[1797854531.482][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND InitSession {\"capabilities\": {\"firstMatch\": [ {\"browserName\": \"chrome\",\"goog:chromeOptions\": {\"args\": [ \"--remote-allow-origins=*\" ],\"binary\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\",\"extensions\": [  ]},\"goog:loggingPrefs\": {\"browser\": \"ALL\",\"driver\": \"ALL\"}} ]}}",
+            "RESPONSE": "[1797854532.399][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE InitSession {\"capabilities\": {\"acceptInsecureCerts\": false,\"browserName\": \"chrome\",\"browserVersion\": \"158.0.8127.108\",\"chrome\": {\"chromedriverVersion\": \"158.0.8127.107 (03768130ff041b65ae5b9ec12e4f1902756ffb44-refs/branch-heads/8127@{#2963})\",\"userDataDir\": \"C:\\\\Users\\\\Anand\\\\AppData\\\\Local\\\\Temp\\\\scoped_dir17772_1934152879\"},\"fedcm:accounts\": true,\"goog:chromeOptions\": {\"debuggerAddress\": \"localhost:56578\"},\"goog:processID\": 6940,\"networkConnectionEnabled\": false,\"pageLoadStrategy\": \"normal\",\"platformName\": \"windows\",\"proxy\": {},\"setWindowRect\": true,\"strictFileInteractability\": false,\"timeouts\": {\"implicit\": 0,\"pageLoad\": 300000,\"script\": 30000},\"unhandledPromptBehavior\": \"dismiss and notify\",\"userAgent\": \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\",\"webauthn:extension:cmtgKey\": true,\"webauthn:extension:credBlob\": true,\"webauthn:extension:largeBlob\": true,\"~~~\": \"...\"},\"sessionId\": \"741bf70dd278737eb143f8e2dbde68a8\"}"
+        },
+        {
+            "COMMAND": "[1797854532.587][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND MaximizeWindow {}",
+            "RESPONSE": "[1797854532.638][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE MaximizeWindow {\"height\": 832,\"width\": 1552,\"x\": -7,\"y\": -7}"
+        },
+        {
+            "COMMAND": "[1797854532.652][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND Navigate {\"url\": \"https://www.youtube.com/\"}",
+            "RESPONSE": "[1797854535.075][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE Navigate"
+        },
+        {
+            "COMMAND": "[1797854535.094][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetUrl {}",
+            "RESPONSE": "[1797854535.448][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetUrl \"https://www.youtube.com/\""
+        },
+        {
+            "COMMAND": "[1797854535.457][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//a[text()='About']\"}",
+            "RESPONSE": "[1797854535.783][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.0637D10197F48D3F6B0211A1B8CB5D36.e.20\"}"
+        },
+        {
+            "COMMAND": "[1797854535.865][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.0637D10197F48D3F6B0211A1B8CB5D36.e.20\"}",
+            "RESPONSE": "[1797854538.470][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854538.484][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//p[@data-cy='pageSubHeading']\"}",
+            "RESPONSE": "[1797854538.493][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.9748D95A255B5024150E9D2248BC9ED3.e.63\"}"
+        },
+        {
+            "COMMAND": "[1797854538.518][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//p[@data-cy='pageSubHeading']\"}",
+            "RESPONSE": "[1797854538.522][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.9748D95A255B5024150E9D2248BC9ED3.e.63\"}"
+        },
+        {
+            "COMMAND": "[1797854538.525][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.9748D95A255B5024150E9D2248BC9ED3.e.63\"}",
+            "RESPONSE": "[1797854538.539][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Our mission is to give everyone a voice and show them the world.\\n\\nWe believe that everyone deserves to have a voice, and that the world is a better place when we listen, share and build community t...\""
+        },
+        {
+            "COMMAND": "[1797854538.544][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GoBack {}",
+            "RESPONSE": "[1797854540.301][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GoBack"
+        },
+        {
+            "COMMAND": "[1797854540.305][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Movies & TV\"}",
+            "RESPONSE": "[1797854540.364][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"link text\",\"selector\":\"Movies & TV\"}(Session info: chrome=158.0.8127.108)"
+        },
+        {
+            "COMMAND": "[1797854540.887][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Movies & TV\"}",
+            "RESPONSE": "[1797854540.948][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.140\"}"
+        },
+        {
+            "COMMAND": "[1797854540.967][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Movies & TV\"}",
+            "RESPONSE": "[1797854540.998][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.140\"}"
+        },
+        {
+            "COMMAND": "[1797854541.014][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Movies & TV\"}",
+            "RESPONSE": "[1797854541.044][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.140\"}"
+        },
+        {
+            "COMMAND": "[1797854541.059][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.140\"}",
+            "RESPONSE": "[1797854541.130][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854541.134][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Top selling\"}",
+            "RESPONSE": "[1797854541.194][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"link text\",\"selector\":\"Top selling\"}(Session info: chrome=158.0.8127.108)"
+        },
+        {
+            "COMMAND": "[1797854541.707][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Top selling\"}",
+            "RESPONSE": "[1797854541.967][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"link text\",\"selector\":\"Top selling\"}(Session info: chrome=158.0.8127.108)"
+        },
+        {
+            "COMMAND": "[1797854542.476][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Top selling\"}",
+            "RESPONSE": "[1797854542.555][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.267\"}"
+        },
+        {
+            "COMMAND": "[1797854542.567][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"(//div[@id='right-arrow']/ytd-button-renderer)[1]\"}",
+            "RESPONSE": "[1797854542.575][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.347\"}"
+        },
+        {
+            "COMMAND": "[1797854542.586][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.347\"}",
+            "RESPONSE": "[1797854542.689][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854543.721][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.347\"}",
+            "RESPONSE": "[1797854543.819][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854544.842][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.347\"}",
+            "RESPONSE": "[1797854544.932][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854545.962][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"(//div[@id='scroll-container']/div)[1]/ytd-grid-movie-renderer\"}",
+            "RESPONSE": "[1797854545.977][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.354\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.355\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.356\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.357\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.358\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.359\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.360\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.361\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.362\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.363\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.364\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.365\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.366\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.367\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.368\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.369\"} ]"
+        },
+        {
+            "COMMAND": "[1797854545.983][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"((//div[@id='scroll-container']/div)[1]/ytd-grid-movie-renderer)[16]/descendant::div[@class='ytBadgeShapeText'][3]\"}",
+            "RESPONSE": "[1797854545.994][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.370\"}"
+        },
+        {
+            "COMMAND": "[1797854545.998][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.370\"}",
+            "RESPONSE": "[1797854546.012][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"U/A\""
+        },
+        {
+            "COMMAND": "[1797854546.021][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"((//div[@id='scroll-container']/div)[1]/ytd-grid-movie-renderer)[16]/a/span\"}",
+            "RESPONSE": "[1797854546.036][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.371\"}"
+        },
+        {
+            "COMMAND": "[1797854546.039][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.371\"}",
+            "RESPONSE": "[1797854546.049][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Action & adventure \u2022 2023\""
+        },
+        {
+            "COMMAND": "[1797854546.055][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Music\"}",
+            "RESPONSE": "[1797854546.106][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.205\"}"
+        },
+        {
+            "COMMAND": "[1797854546.110][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.205\"}",
+            "RESPONSE": "[1797854546.175][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854549.184][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//span[text()='This year in music']//ancestor::div[@id='dismissible']//ytd-rich-item-renderer[last()]\"}",
+            "RESPONSE": "[1797854549.205][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1255\"}"
+        },
+        {
+            "COMMAND": "[1797854549.211][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindChildElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1255\",\"using\": \"xpath\",\"value\": \".//h3\"}",
+            "RESPONSE": "[1797854549.220][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindChildElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.486\"}"
+        },
+        {
+            "COMMAND": "[1797854549.231][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindChildElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1255\",\"using\": \"xpath\",\"value\": \".//div[@class='ytBadgeShapeText']\"}",
+            "RESPONSE": "[1797854549.239][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindChildElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1256\"}"
+        },
+        {
+            "COMMAND": "[1797854549.242][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.486\"}",
+            "RESPONSE": "[1797854549.253][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Telugu Hits 2026\""
+        },
+        {
+            "COMMAND": "[1797854549.255][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1256\"}",
+            "RESPONSE": "[1797854549.265][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"50 songs\""
+        },
+        {
+            "COMMAND": "[1797854549.268][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1256\"}",
+            "RESPONSE": "[1797854549.276][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"50 songs\""
+        },
+        {
+            "COMMAND": "[1797854549.284][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"link text\",\"value\": \"Live\"}",
+            "RESPONSE": "[1797854549.319][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.210\"}"
+        },
+        {
+            "COMMAND": "[1797854549.328][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND ClickElement {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.210\"}",
+            "RESPONSE": "[1797854549.417][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE ClickElement"
+        },
+        {
+            "COMMAND": "[1797854549.420][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}",
+            "RESPONSE": "[1797854549.465][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}(Session info: chrome=158.0.8127.108)"
+        },
+        {
+            "COMMAND": "[1797854549.982][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}",
+            "RESPONSE": "[1797854549.991][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement ERROR no such element: Unable to locate element: {\"method\":\"xpath\",\"selector\":\"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}(Session info: chrome=158.0.8127.108)"
+        },
+        {
+            "COMMAND": "[1797854550.503][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}",
+            "RESPONSE": "[1797854551.169][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1277\"}"
+        },
+        {
+            "COMMAND": "[1797854551.300][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElement {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']\"}",
+            "RESPONSE": "[1797854551.328][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElement {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1277\"}"
+        },
+        {
+            "COMMAND": "[1797854551.365][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']/ancestor::div[@id='dismissible']/descendant::div[@id='meta']/h3/a/yt-formatted-string\"}",
+            "RESPONSE": "[1797854551.457][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1446\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1457\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1468\"} ]"
+        },
+        {
+            "COMMAND": "[1797854551.468][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1446\"}",
+            "RESPONSE": "[1797854551.502][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Aaj Tak LIVE TV: Dangal| Parliament Winter Session Updates | PM Modi |UP Election| BJP| Sonia Gandhi\""
+        },
+        {
+            "COMMAND": "[1797854551.507][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1457\"}",
+            "RESPONSE": "[1797854551.521][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Rashtra Ki Baat: \u092b\u0948\u0938\u0932\u0947 \u0915\u0940 \u0918\u0921\u093c\u0940...\u0938\u093e\u0925 \u092f\u093e \u0905\u0932\u0917 Rahul-Akhilesh ? Manak Gupta | INDIA Alliance | UP Chunav\""
+        },
+        {
+            "COMMAND": "[1797854551.523][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1468\"}",
+            "RESPONSE": "[1797854551.535][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"Aaj Tak LIVE TV: Winter Session | Sonia Gandhi | PM Modi | Rahul Gandhi | Asansol Mines | Hindi News\""
+        },
+        {
+            "COMMAND": "[1797854551.538][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND FindElements {\"using\": \"xpath\",\"value\": \"//div[@id='dismissible']/descendant::span[text()='Live Now - News']/ancestor::div[@id='dismissible']/descendant::div[@id='metadata-line']/span\"}",
+            "RESPONSE": "[1797854551.557][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE FindElements [ {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1556\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1557\"}, {\"element-6066-11e4-a52e-4f735466cecf\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1558\"} ]"
+        },
+        {
+            "COMMAND": "[1797854551.563][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1556\"}",
+            "RESPONSE": "[1797854551.577][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"27K watching\""
+        },
+        {
+            "COMMAND": "[1797854551.579][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1557\"}",
+            "RESPONSE": "[1797854551.585][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"15K watching\""
+        },
+        {
+            "COMMAND": "[1797854551.587][INFO]: [741bf70dd278737eb143f8e2dbde68a8] COMMAND GetElementText {\"id\": \"f.5FE79B5D75239C3C820BADAC228731AD.d.BC96F22282FE05DACF0CF236B50F4768.e.1558\"}",
+            "RESPONSE": "[1797854551.600][INFO]: [741bf70dd278737eb143f8e2dbde68a8] RESPONSE GetElementText \"7.3K watching\""
+        }
+    ]
+}
